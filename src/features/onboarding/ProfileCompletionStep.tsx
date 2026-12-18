@@ -160,11 +160,11 @@ export function ProfileCompletionStep({
                   width: 24,
                   height: 24,
                   borderRadius: '9999px',
-                  backgroundColor: 'var(--color-text-primary)',
+                  backgroundColor: 'var(--color-background-inverted)',
                   pointerEvents: 'none',
                 }}
               >
-                <Plus size={12} weight="bold" color="var(--color-text-inverse)" />
+                <Plus size={12} weight="bold" color="var(--color-background-surface)" />
               </VStack>
             </VStack>
           )}
